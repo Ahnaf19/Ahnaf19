@@ -16,8 +16,8 @@ I helped build and ship v1.0 of [Maveric](https://github.com/lf-connectivity/mav
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg" /><img src="assets/stack/postgresql-light.svg" height="28" alt="PostgreSQL" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/kafka-dark.svg" /><img src="assets/stack/kafka-light.svg" height="28" alt="Kafka" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg" /><img src="assets/stack/mcp-light.svg" height="28" alt="MCP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/langgraph-dark.svg" /><img src="assets/stack/langgraph-light.svg" height="28" alt="LangGraph" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pytorch-dark.svg" /><img src="assets/stack/pytorch-light.svg" height="28" alt="PyTorch" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-dark.svg" /><img src="assets/stack/docker-light.svg" height="28" alt="Docker" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/aws-dark.svg" /><img src="assets/stack/aws-light.svg" height="28" alt="AWS" /></picture>
 </p>
 
