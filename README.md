@@ -38,4 +38,4 @@ I helped build and ship v1.0 of [Maveric](https://github.com/lf-connectivity/mav
 
 An idea, a problem, a nuisance, or just a good joke.
 
-[Send it to me](mailto:ahnaftanjid19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahnaf-tanjid19)
+[Mail it to me](mailto:ahnaftanjid19@gmail.com) or [DM me on LinkedIn](https://www.linkedin.com/in/ahnaf-tanjid19)
