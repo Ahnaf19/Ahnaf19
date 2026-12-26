@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" role="img" aria-labelledby="t d">
 <title id="t">what does Ahnaf Tanjid do?</title>
-<desc id="d">Terminal session. what does Ahnaf Tanjid do? day job: backend and ai/ml, mostly python. at night: the side project beside the side projects. build: tools, retrieval, training pipelines. write: medium posts about the latest rabbit hole. debate: design choices, an old university habit. want to know which pizza he likes most?</desc>
+<desc id="d">Terminal session. what does Ahnaf Tanjid do? day job: backend and ai/ml, mostly python. at night: the side project beside the side projects. build: tools, retrieval, training pipelines. write: medium posts about the latest rabbit hole. debate: design choices, an old university habit. want to know which pizza he likes most? 🍕</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:22px;white-space:pre}
-.a{animation-duration:16.8s;animation-iteration-count:infinite;animation-timing-function:step-end}
+.a{animation-duration:16.9s;animation-iteration-count:infinite;animation-timing-function:step-end}
 .cover{transform:scaleX(0)}
 .cursor{opacity:0}
-@keyframes cover-q{0%{transform:scaleX(1)}5.357%{transform:scaleX(1);animation-timing-function:steps(26,end)}15.417%,100%{transform:scaleX(0)}}
-@keyframes move-q{0%{transform:translateX(0)}5.357%{transform:translateX(0);animation-timing-function:steps(26,end)}15.417%,100%{transform:translateX(344.5px)}}
-@keyframes show-q{0%{opacity:1}18.095%,100%{opacity:0}}
-@keyframes dot-1{0%{opacity:0}18.690%,100%{opacity:1}}
-@keyframes done-1{0%{opacity:0}21.345%,100%{opacity:1}}
-@keyframes cover-1{0%{transform:scaleX(1)}18.988%{transform:scaleX(1);animation-timing-function:steps(44,end)}21.345%,100%{transform:scaleX(0)}}
-@keyframes move-1{0%{transform:translateX(0)}18.988%{transform:translateX(0);animation-timing-function:steps(44,end)}21.345%,100%{transform:translateX(583.0px)}}
-@keyframes show-1{0%{opacity:0}18.988%{opacity:1}21.345%,100%{opacity:0}}
-@keyframes dot-2{0%{opacity:0}21.762%,100%{opacity:1}}
-@keyframes cover-2{0%{transform:scaleX(1)}22.060%{transform:scaleX(1);animation-timing-function:steps(53,end)}24.899%,100%{transform:scaleX(0)}}
-@keyframes move-2{0%{transform:translateX(0)}22.060%{transform:translateX(0);animation-timing-function:steps(53,end)}24.899%,100%{transform:translateX(702.25px)}}
-@keyframes show-2{0%{opacity:0}22.060%{opacity:1}24.899%,100%{opacity:0}}
-@keyframes dot-3{0%{opacity:0}25.315%,100%{opacity:1}}
-@keyframes done-3{0%{opacity:0}28.185%,100%{opacity:1}}
-@keyframes cover-3{0%{transform:scaleX(1)}25.613%{transform:scaleX(1);animation-timing-function:steps(48,end)}28.185%,100%{transform:scaleX(0)}}
-@keyframes move-3{0%{transform:translateX(0)}25.613%{transform:translateX(0);animation-timing-function:steps(48,end)}28.185%,100%{transform:translateX(636.0px)}}
-@keyframes show-3{0%{opacity:0}25.613%{opacity:1}28.185%,100%{opacity:0}}
-@keyframes dot-4{0%{opacity:0}28.601%,100%{opacity:1}}
-@keyframes done-4{0%{opacity:0}31.738%,100%{opacity:1}}
-@keyframes cover-4{0%{transform:scaleX(1)}28.899%{transform:scaleX(1);animation-timing-function:steps(53,end)}31.738%,100%{transform:scaleX(0)}}
-@keyframes move-4{0%{transform:translateX(0)}28.899%{transform:translateX(0);animation-timing-function:steps(53,end)}31.738%,100%{transform:translateX(702.25px)}}
-@keyframes show-4{0%{opacity:0}28.899%{opacity:1}31.738%,100%{opacity:0}}
-@keyframes dot-5{0%{opacity:0}32.155%,100%{opacity:1}}
-@keyframes done-5{0%{opacity:0}35.185%,100%{opacity:1}}
-@keyframes cover-5{0%{transform:scaleX(1)}32.452%{transform:scaleX(1);animation-timing-function:steps(51,end)}35.185%,100%{transform:scaleX(0)}}
-@keyframes move-5{0%{transform:translateX(0)}32.452%{transform:translateX(0);animation-timing-function:steps(51,end)}35.185%,100%{transform:translateX(675.75px)}}
-@keyframes show-5{0%{opacity:0}32.452%{opacity:1}35.185%,100%{opacity:0}}
-@keyframes cover-c{0%{transform:scaleX(1)}37.089%{transform:scaleX(1);animation-timing-function:steps(39,end)}39.179%,100%{transform:scaleX(0)}}
-@keyframes move-c{0%{transform:translateX(0)}37.089%{transform:translateX(0);animation-timing-function:steps(39,end)}39.179%,100%{transform:translateX(516.75px)}}
-@keyframes show-c{0%{opacity:0}37.089%{opacity:1}39.179%,100%{opacity:0}}
-@keyframes prompt{0%{opacity:0}40.667%,100%{opacity:1}}
-@keyframes blink{0%{opacity:0}40.667%{opacity:1}43.940%{opacity:0}47.214%{opacity:1}50.488%{opacity:0}53.762%{opacity:1}57.036%{opacity:0}60.310%{opacity:1}63.583%{opacity:0}66.857%{opacity:1}70.131%{opacity:0}73.405%{opacity:1}76.679%{opacity:0}79.952%{opacity:1}83.226%{opacity:0}86.500%{opacity:1}89.774%{opacity:0}93.048%{opacity:1}100%{opacity:1}}
-@keyframes clear{0%,95.833%{opacity:1;animation-timing-function:linear}98.214%,100%{opacity:0}}
+@keyframes cover-q{0%{transform:scaleX(1)}5.325%{transform:scaleX(1);animation-timing-function:steps(26,end)}15.325%,100%{transform:scaleX(0)}}
+@keyframes move-q{0%{transform:translateX(0)}5.325%{transform:translateX(0);animation-timing-function:steps(26,end)}15.325%,100%{transform:translateX(344.5px)}}
+@keyframes show-q{0%{opacity:1}17.988%,100%{opacity:0}}
+@keyframes dot-1{0%{opacity:0}18.580%,100%{opacity:1}}
+@keyframes done-1{0%{opacity:0}21.219%,100%{opacity:1}}
+@keyframes cover-1{0%{transform:scaleX(1)}18.876%{transform:scaleX(1);animation-timing-function:steps(44,end)}21.219%,100%{transform:scaleX(0)}}
+@keyframes move-1{0%{transform:translateX(0)}18.876%{transform:translateX(0);animation-timing-function:steps(44,end)}21.219%,100%{transform:translateX(583.0px)}}
+@keyframes show-1{0%{opacity:0}18.876%{opacity:1}21.219%,100%{opacity:0}}
+@keyframes dot-2{0%{opacity:0}21.633%,100%{opacity:1}}
+@keyframes cover-2{0%{transform:scaleX(1)}21.929%{transform:scaleX(1);animation-timing-function:steps(53,end)}24.751%,100%{transform:scaleX(0)}}
+@keyframes move-2{0%{transform:translateX(0)}21.929%{transform:translateX(0);animation-timing-function:steps(53,end)}24.751%,100%{transform:translateX(702.25px)}}
+@keyframes show-2{0%{opacity:0}21.929%{opacity:1}24.751%,100%{opacity:0}}
+@keyframes dot-3{0%{opacity:0}25.166%,100%{opacity:1}}
+@keyframes done-3{0%{opacity:0}28.018%,100%{opacity:1}}
+@keyframes cover-3{0%{transform:scaleX(1)}25.462%{transform:scaleX(1);animation-timing-function:steps(48,end)}28.018%,100%{transform:scaleX(0)}}
+@keyframes move-3{0%{transform:translateX(0)}25.462%{transform:translateX(0);animation-timing-function:steps(48,end)}28.018%,100%{transform:translateX(636.0px)}}
+@keyframes show-3{0%{opacity:0}25.462%{opacity:1}28.018%,100%{opacity:0}}
+@keyframes dot-4{0%{opacity:0}28.432%,100%{opacity:1}}
+@keyframes done-4{0%{opacity:0}31.550%,100%{opacity:1}}
+@keyframes cover-4{0%{transform:scaleX(1)}28.728%{transform:scaleX(1);animation-timing-function:steps(53,end)}31.550%,100%{transform:scaleX(0)}}
+@keyframes move-4{0%{transform:translateX(0)}28.728%{transform:translateX(0);animation-timing-function:steps(53,end)}31.550%,100%{transform:translateX(702.25px)}}
+@keyframes show-4{0%{opacity:0}28.728%{opacity:1}31.550%,100%{opacity:0}}
+@keyframes dot-5{0%{opacity:0}31.964%,100%{opacity:1}}
+@keyframes done-5{0%{opacity:0}34.976%,100%{opacity:1}}
+@keyframes cover-5{0%{transform:scaleX(1)}32.260%{transform:scaleX(1);animation-timing-function:steps(51,end)}34.976%,100%{transform:scaleX(0)}}
+@keyframes move-5{0%{transform:translateX(0)}32.260%{transform:translateX(0);animation-timing-function:steps(51,end)}34.976%,100%{transform:translateX(675.75px)}}
+@keyframes show-5{0%{opacity:0}32.260%{opacity:1}34.976%,100%{opacity:0}}
+@keyframes cover-c{0%{transform:scaleX(1)}36.870%{transform:scaleX(1);animation-timing-function:steps(42,end)}39.107%,100%{transform:scaleX(0)}}
+@keyframes move-c{0%{transform:translateX(0)}36.870%{transform:translateX(0);animation-timing-function:steps(42,end)}39.107%,100%{transform:translateX(556.5px)}}
+@keyframes show-c{0%{opacity:0}36.870%{opacity:1}39.107%,100%{opacity:0}}
+@keyframes prompt{0%{opacity:0}40.586%,100%{opacity:1}}
+@keyframes blink{0%{opacity:0}40.586%{opacity:1}43.840%{opacity:0}47.095%{opacity:1}50.349%{opacity:0}53.604%{opacity:1}56.858%{opacity:0}60.112%{opacity:1}63.367%{opacity:0}66.621%{opacity:1}69.876%{opacity:0}73.130%{opacity:1}76.385%{opacity:0}79.639%{opacity:1}82.893%{opacity:0}86.148%{opacity:1}89.402%{opacity:0}92.657%{opacity:1}100%{opacity:1}}
+@keyframes clear{0%,95.858%{opacity:1;animation-timing-function:linear}98.225%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.a{animation:none!important}}
 </style>
 <clipPath id="c"><rect x="1" y="1" width="798" height="394" rx="10"/></clipPath>
@@ -79,8 +79,8 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="217.0" y="286" textLength="516.75" fill="#f0f6fc">design choices, an old university habit</text>
 <rect class="a cover" x="57" y="266" width="677.75" height="28" fill="#0d1117" style="animation-name:cover-5;transform-origin:734.75px 0"/>
 <g class="a cursor" style="animation-name:show-5"><rect class="a" x="59" y="268" width="11" height="23" fill="#f0f6fc" style="animation-name:move-5"/></g>
-<text x="32" y="334" textLength="516.75" fill="#f0f6fc">want to know which pizza he likes most?</text>
-<rect class="a cover" x="31" y="314" width="518.75" height="28" fill="#0d1117" style="animation-name:cover-c;transform-origin:549.75px 0"/>
+<text x="32" y="334" textLength="556.5" fill="#f0f6fc">want to know which pizza he likes most? 🍕</text>
+<rect class="a cover" x="31" y="314" width="558.5" height="28" fill="#0d1117" style="animation-name:cover-c;transform-origin:589.5px 0"/>
 <g class="a cursor" style="animation-name:show-c"><rect class="a" x="33" y="316" width="11" height="23" fill="#f0f6fc" style="animation-name:move-c"/></g>
 <text class="a" x="32" y="372" fill="#9198a1" style="animation-name:prompt">&gt;</text><rect class="a" x="59" y="354" width="11" height="23" fill="#f0f6fc" style="animation-name:blink"/>
 </g>

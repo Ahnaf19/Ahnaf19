@@ -10,6 +10,7 @@ the header's alt text in README.md. Needs only Python 3, no packages.
 """
 import re
 import sys
+import unicodedata
 from html import escape
 from pathlib import Path
 
@@ -26,7 +27,7 @@ LINES = [
     ("debate()", "design choices, an old university habit", "green"),
 ]
 
-CLOSING = "want to know which pizza he likes most?"
+CLOSING = "want to know which pizza he likes most? 🍕"
 
 # seconds
 WAIT_BEFORE_TYPING = 0.9
@@ -52,12 +53,17 @@ THEMES = {
 }
 
 
+def cols(text):
+    """Width in terminal columns: an emoji takes two."""
+    return sum(2 if unicodedata.east_asian_width(ch) in "WF" else 1 for ch in text)
+
+
 def check_lengths():
     problems = []
 
     def check(text, limit):
-        if len(text) > limit:
-            problems.append(f'  "{text}" is {len(text)} characters, the limit is {limit}')
+        if cols(text) > limit:
+            problems.append(f'  "{text}" is {cols(text)} characters, the limit is {limit}')
 
     check(QUESTION, int((RIGHT - INDENT) / CHAR))
     check(CLOSING, int((RIGHT - LEFT) / CHAR))
@@ -73,15 +79,15 @@ def check_lengths():
 def timeline():
     """Start and end second of every typed line, the end of typing, and the loop length."""
     start = WAIT_BEFORE_TYPING
-    question = (start, start + len(QUESTION) * TYPE_PER_CHAR)
+    question = (start, start + cols(QUESTION) * TYPE_PER_CHAR)
     now = question[1] + PAUSE_AFTER_QUESTION
     answers = []
     for _, answer, _ in LINES:
-        end = now + (COL + len(answer)) * STREAM_PER_CHAR
+        end = now + (COL + cols(answer)) * STREAM_PER_CHAR
         answers.append((now, end))
         now = end + PAUSE_BETWEEN_LINES
     now += 0.2
-    closing = (now, now + len(CLOSING) * STREAM_PER_CHAR)
+    closing = (now, now + cols(CLOSING) * STREAM_PER_CHAR)
     done = closing[1] + 0.25
     return question, answers, closing, done, round(done + HOLD, 1)
 
@@ -94,7 +100,7 @@ def render(c, description):
         return f"{seconds / loop * 100:.3f}%"
 
     def text(x, y, content, colour):
-        body.append(f'<text x="{x}" y="{y}" textLength="{len(content) * CHAR}" '
+        body.append(f'<text x="{x}" y="{y}" textLength="{cols(content) * CHAR}" '
                     f'fill="{colour}">{escape(content)}</text>')
 
     def typed(name, x, y, chars, start, end, cursor_from, cursor_to):
@@ -116,7 +122,7 @@ def render(c, description):
 
     y = 94
     text(INDENT, y, QUESTION, c["fg"])
-    typed("q", INDENT, y, len(QUESTION), *question, 0, question[1] + 0.45)
+    typed("q", INDENT, y, cols(QUESTION), *question, 0, question[1] + 0.45)
 
     y += 48 - ROW
     for i, ((call, answer, circle), (start, end)) in enumerate(zip(LINES, answers), 1):
@@ -128,11 +134,11 @@ def render(c, description):
             body.append(f'<circle class="a" cx="38" cy="{y - 7}" r="6.4" fill="{c["green"]}" style="animation-name:done-{i}"/>')
         text(INDENT, y, call, c["muted"])
         text(INDENT + COL * CHAR, y, answer, c["fg"])
-        typed(i, INDENT, y, COL + len(answer), start, end, start, end)
+        typed(i, INDENT, y, COL + cols(answer), start, end, start, end)
 
     y += 48
     text(LEFT, y, CLOSING, c["fg"])
-    typed("c", LEFT, y, len(CLOSING), *closing, *closing)
+    typed("c", LEFT, y, cols(CLOSING), *closing, *closing)
 
     # the waiting prompt, with a cursor that blinks until the loop restarts
     y += 38

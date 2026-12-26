@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
-  <img src="assets/terminal-light.svg" width="100%" alt="Terminal session. what does Ahnaf Tanjid do? day job: backend and ai/ml, mostly python. at night: the side project beside the side projects. build: tools, retrieval, training pipelines. write: medium posts about the latest rabbit hole. debate: design choices, an old university habit. want to know which pizza he likes most?" />
+  <img src="assets/terminal-light.svg" width="100%" alt="Terminal session. what does Ahnaf Tanjid do? day job: backend and ai/ml, mostly python. at night: the side project beside the side projects. build: tools, retrieval, training pipelines. write: medium posts about the latest rabbit hole. debate: design choices, an old university habit. want to know which pizza he likes most? 🍕" />
 </picture>
 
 ### Hi, I'm Ahnaf 👋
