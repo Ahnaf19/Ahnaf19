@@ -29,10 +29,11 @@ I helped build and ship v1.0 of [Maveric](https://github.com/lf-connectivity/mav
 
 ### Find me [@Medium](https://medium.com/@ahnaftanjid19)
 
-- **Kafka and long-running jobs:** how a training job gets lost when its worker crashes. [What it taught me](https://medium.com/@ahnaftanjid19/when-training-never-ends-how-a-simple-kafka-epic-rewired-my-mental-model-586a87cdd331)
+- **The 1M requests per second question:** what interviewers are really testing, and how a junior can talk it through. [How to face it](https://medium.com/@ahnaftanjid19/how-to-face-the-1m-rps-question-as-a-junior-engineer-bc843215456a)
+- **Prompt, context, harness, loop:** the new AI agent terms, explained by following one coding agent. [How they fit together](https://medium.com/@ahnaftanjid19/prompt-context-harness-loop-how-the-new-ai-agent-vocabulary-fits-together-811571376321)
 - **MCP tools:** the agent re-reads every connected tool on every call. [What a long list costs](https://medium.com/@ahnaftanjid19/too-many-mcp-tools-what-a-long-tool-list-costs-bb125afb0a6c)
 - **Vector search in pgvector:** IVFFlat, HNSW, or no index at all. [How to choose](https://medium.com/@ahnaftanjid19/choosing-a-vector-index-in-pgvector-b2709791a9e8)
-- **Slow GROUP BY in Postgres:** why adding an index doesn't help. [What does](https://medium.com/@ahnaftanjid19/why-an-index-cant-speed-up-a-group-by-94d2ed96c556)
+- **Kafka and long-running jobs:** how a training job gets lost when its worker crashes. [What it taught me](https://medium.com/@ahnaftanjid19/when-training-never-ends-how-a-simple-kafka-epic-rewired-my-mental-model-586a87cdd331)
 
 ### Got a strange one?
 
