@@ -1,32 +1,41 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
+  <img src="assets/terminal-light.svg" width="100%" alt="Terminal session. What does Ahnaf do? Day job: backend and AI/ML, mostly Python. At night: the side project beside the side projects. Build: tools, retrieval, training pipelines. Write: Medium posts about the latest rabbit hole. Debate: design choices, an old university habit." />
+</picture>
+
 ### Hi, I'm Ahnaf 👋
 
 I'm a Python engineer in Dhaka, working where backend meets AI/ML. Most of my work is the part around the model: the tools an agent is allowed to call, the retrieval that feeds it, the pipelines that train it, and the auth, queues and tests that keep all of it honest.
 
 I helped build and ship v1.0 of [Maveric](https://github.com/lf-connectivity/maveric), Linux Foundation Connectivity's open-source platform for developing cellular network optimization algorithms. I'm also on the technical steering committee of [Open M-Plane](https://github.com/lf-connectivity/open-mplane), its O-RAN management plane software.
 
-#### Things I've built
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg" /><img src="assets/stack/python-light.svg" height="28" alt="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/go-dark.svg" /><img src="assets/stack/go-light.svg" height="28" alt="Go" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/fastapi-dark.svg" /><img src="assets/stack/fastapi-light.svg" height="28" alt="FastAPI" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg" /><img src="assets/stack/postgresql-light.svg" height="28" alt="PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/kafka-dark.svg" /><img src="assets/stack/kafka-light.svg" height="28" alt="Kafka" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg" /><img src="assets/stack/mcp-light.svg" height="28" alt="MCP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pytorch-dark.svg" /><img src="assets/stack/pytorch-light.svg" height="28" alt="PyTorch" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-dark.svg" /><img src="assets/stack/docker-light.svg" height="28" alt="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/aws-dark.svg" /><img src="assets/stack/aws-light.svg" height="28" alt="AWS" /></picture>
+</p>
 
-- **[RailBook](https://github.com/Ahnaf19/railbook)**: train ticket booking where two people can click the same seat at the same moment and exactly one gets it. Row-level locks, idempotent payments, and race tests against a real Postgres.
-- **[paper-trail](https://github.com/Ahnaf19/paper-trail)**: ingests arXiv papers into Postgres and answers questions about them, with every answer citing the papers it came from.
-- **[Recall](https://github.com/Ahnaf19/recall)**: turns a technical PDF into an adaptive quiz. It tracks how well you know each concept, lets that fade over time, and picks the next question from there.
-- **[Chronoq](https://github.com/Ahnaf19/chronoq)**: a job scheduler that learns how long tasks take and runs the short ones first. Works with Celery: `pip install chronoq-celery`.
-- **[JobSnap](https://github.com/Ahnaf19/JobSnap)**: browser extension and CLI that saves job posts before they expire.
-- **[medi-cabinet](https://github.com/Ahnaf19/medi-cabinet)**: a Telegram bot that keeps track of a family's leftover medicines, so they get used instead of thrown away.
+### A few highlights
 
-#### What I work with
+- **[Maveric v1.0](https://github.com/lf-connectivity/maveric)**: a simulated cell network, so bad ideas fail somewhere harmless. I worked on traffic generation, load balancing, energy saving and handovers.
+- **[exocortex](https://github.com/Ahnaf19/exocortex)**: my own ticket-to-PR flow for Claude Code, from triaging a GitHub issue to closing it.
+- **[JobSnap](https://github.com/Ahnaf19/JobSnap)**: a Chrome extension and CLI that saves job posts before they disappear.
 
-- **Backend:** Python, FastAPI, Go, PostgreSQL, Kafka, Redis
-- **AI/ML:** MCP, RAG, pgvector, PyTorch, scikit-learn, MLflow
-- **Shipping it:** pytest, Docker, AWS, GitHub Actions
+### Find me [@Medium](https://medium.com/@ahnaftanjid19)
 
-#### Writing
+- **Kafka and long-running jobs:** how a training job gets lost when its worker crashes. [What it taught me](https://medium.com/@ahnaftanjid19/when-training-never-ends-how-a-simple-kafka-epic-rewired-my-mental-model-586a87cdd331)
+- **MCP tools:** the agent re-reads every connected tool on every call. [What a long list costs](https://medium.com/@ahnaftanjid19/too-many-mcp-tools-what-a-long-tool-list-costs-bb125afb0a6c)
+- **Vector search in pgvector:** IVFFlat, HNSW, or no index at all. [How to choose](https://medium.com/@ahnaftanjid19/choosing-a-vector-index-in-pgvector-b2709791a9e8)
+- **Slow GROUP BY in Postgres:** why adding an index doesn't help. [What does](https://medium.com/@ahnaftanjid19/why-an-index-cant-speed-up-a-group-by-94d2ed96c556)
 
-I write on [Medium](https://medium.com/@ahnaftanjid19) about things I had to work out for myself. A few to start with:
+### Got a strange one?
 
-- [Too many MCP tools: what a long tool list costs](https://medium.com/@ahnaftanjid19/too-many-mcp-tools-what-a-long-tool-list-costs-bb125afb0a6c)
-- [Choosing a Vector Index in pgvector](https://medium.com/@ahnaftanjid19/choosing-a-vector-index-in-pgvector-b2709791a9e8)
-- [Why does a yes/no classifier "rank" anything?](https://medium.com/@ahnaftanjid19/why-does-a-yes-no-classifier-rank-anything-42a74d1c174a)
+An idea, a problem, a nuisance, or just a good joke.
 
-#### Say hi
-
-[ahnaftanjid19@gmail.com](mailto:ahnaftanjid19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahnaf-tanjid19) · [Medium](https://medium.com/@ahnaftanjid19)
+[Send it to me](mailto:ahnaftanjid19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahnaf-tanjid19)
