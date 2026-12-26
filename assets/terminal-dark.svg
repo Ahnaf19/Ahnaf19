@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" role="img" aria-labelledby="t d">
-<title id="t">What does Ahnaf Tanjid do?</title>
-<desc id="d">A terminal session. Day job: backend and ai/ml, mostly python. At night: the side project beside the side projects. Build: tools, retrieval, training pipelines. Write: medium posts about the latest rabbit hole. Debate: design choices, an old university habit. Want to know which pizza he likes most?</desc>
+<title id="t">what does Ahnaf Tanjid do?</title>
+<desc id="d">Terminal session. what does Ahnaf Tanjid do? day job: backend and ai/ml, mostly python. at night: the side project beside the side projects. build: tools, retrieval, training pipelines. write: medium posts about the latest rabbit hole. debate: design choices, an old university habit. want to know which pizza he likes most?</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:22px;white-space:pre}
-.a{animation-duration:19.8s;animation-iteration-count:infinite;animation-timing-function:step-end}
+.a{animation-duration:16.8s;animation-iteration-count:infinite;animation-timing-function:step-end}
 .cover{transform:scaleX(0)}
-.cur{opacity:0}
-@keyframes c0{0%{transform:scaleX(1)}4.545%{transform:scaleX(1);animation-timing-function:steps(26,end)}13.081%,100%{transform:scaleX(0)}}
-@keyframes m0{0%{transform:translateX(0)}4.545%{transform:translateX(0);animation-timing-function:steps(26,end)}13.081%,100%{transform:translateX(344.5px)}}
-@keyframes v0{0%{opacity:1}0.001%{opacity:1}15.354%,100%{opacity:0}}
-@keyframes d1{0%{opacity:0}15.859%,100%{opacity:1}}
-@keyframes g1{0%{opacity:0}19.889%,100%{opacity:1}}
-@keyframes c1{0%{transform:scaleX(1)}16.111%{transform:scaleX(1);animation-timing-function:steps(44,end)}19.889%,100%{transform:scaleX(0)}}
-@keyframes m1{0%{transform:translateX(0)}16.111%{transform:translateX(0);animation-timing-function:steps(44,end)}19.889%,100%{transform:translateX(583.0px)}}
-@keyframes v1{0%{opacity:0}16.111%{opacity:1}19.889%,100%{opacity:0}}
-@keyframes d2{0%{opacity:0}20.747%,100%{opacity:1}}
-@keyframes c2{0%{transform:scaleX(1)}21.000%{transform:scaleX(1);animation-timing-function:steps(53,end)}25.551%,100%{transform:scaleX(0)}}
-@keyframes m2{0%{transform:translateX(0)}21.000%{transform:translateX(0);animation-timing-function:steps(53,end)}25.551%,100%{transform:translateX(702.25px)}}
-@keyframes v2{0%{opacity:0}21.000%{opacity:1}25.551%,100%{opacity:0}}
-@keyframes d3{0%{opacity:0}26.409%,100%{opacity:1}}
-@keyframes g3{0%{opacity:0}30.783%,100%{opacity:1}}
-@keyframes c3{0%{transform:scaleX(1)}26.662%{transform:scaleX(1);animation-timing-function:steps(48,end)}30.783%,100%{transform:scaleX(0)}}
-@keyframes m3{0%{transform:translateX(0)}26.662%{transform:translateX(0);animation-timing-function:steps(48,end)}30.783%,100%{transform:translateX(636.0px)}}
-@keyframes v3{0%{opacity:0}26.662%{opacity:1}30.783%,100%{opacity:0}}
-@keyframes d4{0%{opacity:0}31.641%,100%{opacity:1}}
-@keyframes g4{0%{opacity:0}36.444%,100%{opacity:1}}
-@keyframes c4{0%{transform:scaleX(1)}31.894%{transform:scaleX(1);animation-timing-function:steps(53,end)}36.444%,100%{transform:scaleX(0)}}
-@keyframes m4{0%{transform:translateX(0)}31.894%{transform:translateX(0);animation-timing-function:steps(53,end)}36.444%,100%{transform:translateX(702.25px)}}
-@keyframes v4{0%{opacity:0}31.894%{opacity:1}36.444%,100%{opacity:0}}
-@keyframes d5{0%{opacity:0}37.303%,100%{opacity:1}}
-@keyframes g5{0%{opacity:0}41.934%,100%{opacity:1}}
-@keyframes c5{0%{transform:scaleX(1)}37.556%{transform:scaleX(1);animation-timing-function:steps(51,end)}41.934%,100%{transform:scaleX(0)}}
-@keyframes m5{0%{transform:translateX(0)}37.556%{transform:translateX(0);animation-timing-function:steps(51,end)}41.934%,100%{transform:translateX(675.75px)}}
-@keyframes v5{0%{opacity:0}37.556%{opacity:1}41.934%,100%{opacity:0}}
-@keyframes c6{0%{transform:scaleX(1)}44.813%{transform:scaleX(1);animation-timing-function:steps(39,end)}48.162%,100%{transform:scaleX(0)}}
-@keyframes m6{0%{transform:translateX(0)}44.813%{transform:translateX(0);animation-timing-function:steps(39,end)}48.162%,100%{transform:translateX(516.75px)}}
-@keyframes v6{0%{opacity:0}44.813%{opacity:1}48.162%,100%{opacity:0}}
-@keyframes w{0%{opacity:0}49.677%,100%{opacity:1}}
-@keyframes bl{0%{opacity:0}49.677%{opacity:1}52.455%{opacity:0}55.232%{opacity:1}58.010%{opacity:0}60.788%{opacity:1}63.566%{opacity:0}66.343%{opacity:1}69.121%{opacity:0}71.899%{opacity:1}74.677%{opacity:0}77.455%{opacity:1}80.232%{opacity:0}83.010%{opacity:1}85.788%{opacity:0}88.566%{opacity:1}91.343%{opacity:0}94.121%{opacity:1}100%{opacity:1}}
-@keyframes clear{0%,96.465%{opacity:1;animation-timing-function:linear}98.485%,100%{opacity:0}}
+.cursor{opacity:0}
+@keyframes cover-q{0%{transform:scaleX(1)}5.357%{transform:scaleX(1);animation-timing-function:steps(26,end)}15.417%,100%{transform:scaleX(0)}}
+@keyframes move-q{0%{transform:translateX(0)}5.357%{transform:translateX(0);animation-timing-function:steps(26,end)}15.417%,100%{transform:translateX(344.5px)}}
+@keyframes show-q{0%{opacity:1}18.095%,100%{opacity:0}}
+@keyframes dot-1{0%{opacity:0}18.690%,100%{opacity:1}}
+@keyframes done-1{0%{opacity:0}21.345%,100%{opacity:1}}
+@keyframes cover-1{0%{transform:scaleX(1)}18.988%{transform:scaleX(1);animation-timing-function:steps(44,end)}21.345%,100%{transform:scaleX(0)}}
+@keyframes move-1{0%{transform:translateX(0)}18.988%{transform:translateX(0);animation-timing-function:steps(44,end)}21.345%,100%{transform:translateX(583.0px)}}
+@keyframes show-1{0%{opacity:0}18.988%{opacity:1}21.345%,100%{opacity:0}}
+@keyframes dot-2{0%{opacity:0}21.762%,100%{opacity:1}}
+@keyframes cover-2{0%{transform:scaleX(1)}22.060%{transform:scaleX(1);animation-timing-function:steps(53,end)}24.899%,100%{transform:scaleX(0)}}
+@keyframes move-2{0%{transform:translateX(0)}22.060%{transform:translateX(0);animation-timing-function:steps(53,end)}24.899%,100%{transform:translateX(702.25px)}}
+@keyframes show-2{0%{opacity:0}22.060%{opacity:1}24.899%,100%{opacity:0}}
+@keyframes dot-3{0%{opacity:0}25.315%,100%{opacity:1}}
+@keyframes done-3{0%{opacity:0}28.185%,100%{opacity:1}}
+@keyframes cover-3{0%{transform:scaleX(1)}25.613%{transform:scaleX(1);animation-timing-function:steps(48,end)}28.185%,100%{transform:scaleX(0)}}
+@keyframes move-3{0%{transform:translateX(0)}25.613%{transform:translateX(0);animation-timing-function:steps(48,end)}28.185%,100%{transform:translateX(636.0px)}}
+@keyframes show-3{0%{opacity:0}25.613%{opacity:1}28.185%,100%{opacity:0}}
+@keyframes dot-4{0%{opacity:0}28.601%,100%{opacity:1}}
+@keyframes done-4{0%{opacity:0}31.738%,100%{opacity:1}}
+@keyframes cover-4{0%{transform:scaleX(1)}28.899%{transform:scaleX(1);animation-timing-function:steps(53,end)}31.738%,100%{transform:scaleX(0)}}
+@keyframes move-4{0%{transform:translateX(0)}28.899%{transform:translateX(0);animation-timing-function:steps(53,end)}31.738%,100%{transform:translateX(702.25px)}}
+@keyframes show-4{0%{opacity:0}28.899%{opacity:1}31.738%,100%{opacity:0}}
+@keyframes dot-5{0%{opacity:0}32.155%,100%{opacity:1}}
+@keyframes done-5{0%{opacity:0}35.185%,100%{opacity:1}}
+@keyframes cover-5{0%{transform:scaleX(1)}32.452%{transform:scaleX(1);animation-timing-function:steps(51,end)}35.185%,100%{transform:scaleX(0)}}
+@keyframes move-5{0%{transform:translateX(0)}32.452%{transform:translateX(0);animation-timing-function:steps(51,end)}35.185%,100%{transform:translateX(675.75px)}}
+@keyframes show-5{0%{opacity:0}32.452%{opacity:1}35.185%,100%{opacity:0}}
+@keyframes cover-c{0%{transform:scaleX(1)}37.089%{transform:scaleX(1);animation-timing-function:steps(39,end)}39.179%,100%{transform:scaleX(0)}}
+@keyframes move-c{0%{transform:translateX(0)}37.089%{transform:translateX(0);animation-timing-function:steps(39,end)}39.179%,100%{transform:translateX(516.75px)}}
+@keyframes show-c{0%{opacity:0}37.089%{opacity:1}39.179%,100%{opacity:0}}
+@keyframes prompt{0%{opacity:0}40.667%,100%{opacity:1}}
+@keyframes blink{0%{opacity:0}40.667%{opacity:1}43.940%{opacity:0}47.214%{opacity:1}50.488%{opacity:0}53.762%{opacity:1}57.036%{opacity:0}60.310%{opacity:1}63.583%{opacity:0}66.857%{opacity:1}70.131%{opacity:0}73.405%{opacity:1}76.679%{opacity:0}79.952%{opacity:1}83.226%{opacity:0}86.500%{opacity:1}89.774%{opacity:0}93.048%{opacity:1}100%{opacity:1}}
+@keyframes clear{0%,95.833%{opacity:1;animation-timing-function:linear}98.214%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.a{animation:none!important}}
 </style>
 <clipPath id="c"><rect x="1" y="1" width="798" height="394" rx="10"/></clipPath>
@@ -48,35 +48,40 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="32" y="94" fill="#9198a1">&gt;</text>
 <g class="a" style="animation-name:clear">
 <text x="58" y="94" textLength="344.5" fill="#f0f6fc">what does Ahnaf Tanjid do?</text>
-<rect class="a cover" x="57" y="74" width="346.5" height="28" fill="#0d1117" style="animation-name:c0;transform-origin:403.5px 0"/>
-<g class="a cur" style="animation-name:v0"><rect class="a" x="59" y="76" width="11" height="23" fill="#f0f6fc" style="animation-name:m0"/></g>
-<circle class="a" cx="38" cy="135" r="6" fill="#d29922" style="animation-name:d1"/>
-<circle class="a" cx="38" cy="135" r="6.4" fill="#3fb950" style="animation-name:g1"/>
-<text x="58" y="142" textLength="119.25" fill="#9198a1">day_job()</text><text x="217.0" y="142" textLength="424.0" fill="#f0f6fc">backend and ai/ml, mostly python</text>
-<rect class="a cover" x="57" y="122" width="585.0" height="28" fill="#0d1117" style="animation-name:c1;transform-origin:642.0px 0"/>
-<g class="a cur" style="animation-name:v1"><rect class="a" x="59" y="124" width="11" height="23" fill="#f0f6fc" style="animation-name:m1"/></g>
-<circle class="a" cx="38" cy="171" r="6" fill="#d29922" style="animation-name:d2"/>
-<text x="58" y="178" textLength="132.5" fill="#9198a1">at_night()</text><text x="217.0" y="178" textLength="543.25" fill="#f0f6fc">the side project beside the side projects</text>
-<rect class="a cover" x="57" y="158" width="704.25" height="28" fill="#0d1117" style="animation-name:c2;transform-origin:761.25px 0"/>
-<g class="a cur" style="animation-name:v2"><rect class="a" x="59" y="160" width="11" height="23" fill="#f0f6fc" style="animation-name:m2"/></g>
-<circle class="a" cx="38" cy="207" r="6" fill="#d29922" style="animation-name:d3"/>
-<circle class="a" cx="38" cy="207" r="6.4" fill="#3fb950" style="animation-name:g3"/>
-<text x="58" y="214" textLength="92.75" fill="#9198a1">build()</text><text x="217.0" y="214" textLength="477.0" fill="#f0f6fc">tools, retrieval, training pipelines</text>
-<rect class="a cover" x="57" y="194" width="638.0" height="28" fill="#0d1117" style="animation-name:c3;transform-origin:695.0px 0"/>
-<g class="a cur" style="animation-name:v3"><rect class="a" x="59" y="196" width="11" height="23" fill="#f0f6fc" style="animation-name:m3"/></g>
-<circle class="a" cx="38" cy="243" r="6" fill="#d29922" style="animation-name:d4"/>
-<circle class="a" cx="38" cy="243" r="6.4" fill="#3fb950" style="animation-name:g4"/>
-<text x="58" y="250" textLength="92.75" fill="#9198a1">write()</text><text x="217.0" y="250" textLength="543.25" fill="#f0f6fc">medium posts about the latest rabbit hole</text>
-<rect class="a cover" x="57" y="230" width="704.25" height="28" fill="#0d1117" style="animation-name:c4;transform-origin:761.25px 0"/>
-<g class="a cur" style="animation-name:v4"><rect class="a" x="59" y="232" width="11" height="23" fill="#f0f6fc" style="animation-name:m4"/></g>
-<circle class="a" cx="38" cy="279" r="6" fill="#d29922" style="animation-name:d5"/>
-<circle class="a" cx="38" cy="279" r="6.4" fill="#3fb950" style="animation-name:g5"/>
-<text x="58" y="286" textLength="106.0" fill="#9198a1">debate()</text><text x="217.0" y="286" textLength="516.75" fill="#f0f6fc">design choices, an old university habit</text>
-<rect class="a cover" x="57" y="266" width="677.75" height="28" fill="#0d1117" style="animation-name:c5;transform-origin:734.75px 0"/>
-<g class="a cur" style="animation-name:v5"><rect class="a" x="59" y="268" width="11" height="23" fill="#f0f6fc" style="animation-name:m5"/></g>
+<rect class="a cover" x="57" y="74" width="346.5" height="28" fill="#0d1117" style="animation-name:cover-q;transform-origin:403.5px 0"/>
+<g class="a cursor" style="animation-name:show-q"><rect class="a" x="59" y="76" width="11" height="23" fill="#f0f6fc" style="animation-name:move-q"/></g>
+<circle class="a" cx="38" cy="135" r="6" fill="#d29922" style="animation-name:dot-1"/>
+<circle class="a" cx="38" cy="135" r="6.4" fill="#3fb950" style="animation-name:done-1"/>
+<text x="58" y="142" textLength="119.25" fill="#9198a1">day_job()</text>
+<text x="217.0" y="142" textLength="424.0" fill="#f0f6fc">backend and ai/ml, mostly python</text>
+<rect class="a cover" x="57" y="122" width="585.0" height="28" fill="#0d1117" style="animation-name:cover-1;transform-origin:642.0px 0"/>
+<g class="a cursor" style="animation-name:show-1"><rect class="a" x="59" y="124" width="11" height="23" fill="#f0f6fc" style="animation-name:move-1"/></g>
+<circle class="a" cx="38" cy="171" r="6" fill="#d29922" style="animation-name:dot-2"/>
+<text x="58" y="178" textLength="132.5" fill="#9198a1">at_night()</text>
+<text x="217.0" y="178" textLength="543.25" fill="#f0f6fc">the side project beside the side projects</text>
+<rect class="a cover" x="57" y="158" width="704.25" height="28" fill="#0d1117" style="animation-name:cover-2;transform-origin:761.25px 0"/>
+<g class="a cursor" style="animation-name:show-2"><rect class="a" x="59" y="160" width="11" height="23" fill="#f0f6fc" style="animation-name:move-2"/></g>
+<circle class="a" cx="38" cy="207" r="6" fill="#d29922" style="animation-name:dot-3"/>
+<circle class="a" cx="38" cy="207" r="6.4" fill="#3fb950" style="animation-name:done-3"/>
+<text x="58" y="214" textLength="92.75" fill="#9198a1">build()</text>
+<text x="217.0" y="214" textLength="477.0" fill="#f0f6fc">tools, retrieval, training pipelines</text>
+<rect class="a cover" x="57" y="194" width="638.0" height="28" fill="#0d1117" style="animation-name:cover-3;transform-origin:695.0px 0"/>
+<g class="a cursor" style="animation-name:show-3"><rect class="a" x="59" y="196" width="11" height="23" fill="#f0f6fc" style="animation-name:move-3"/></g>
+<circle class="a" cx="38" cy="243" r="6" fill="#d29922" style="animation-name:dot-4"/>
+<circle class="a" cx="38" cy="243" r="6.4" fill="#3fb950" style="animation-name:done-4"/>
+<text x="58" y="250" textLength="92.75" fill="#9198a1">write()</text>
+<text x="217.0" y="250" textLength="543.25" fill="#f0f6fc">medium posts about the latest rabbit hole</text>
+<rect class="a cover" x="57" y="230" width="704.25" height="28" fill="#0d1117" style="animation-name:cover-4;transform-origin:761.25px 0"/>
+<g class="a cursor" style="animation-name:show-4"><rect class="a" x="59" y="232" width="11" height="23" fill="#f0f6fc" style="animation-name:move-4"/></g>
+<circle class="a" cx="38" cy="279" r="6" fill="#d29922" style="animation-name:dot-5"/>
+<circle class="a" cx="38" cy="279" r="6.4" fill="#3fb950" style="animation-name:done-5"/>
+<text x="58" y="286" textLength="106.0" fill="#9198a1">debate()</text>
+<text x="217.0" y="286" textLength="516.75" fill="#f0f6fc">design choices, an old university habit</text>
+<rect class="a cover" x="57" y="266" width="677.75" height="28" fill="#0d1117" style="animation-name:cover-5;transform-origin:734.75px 0"/>
+<g class="a cursor" style="animation-name:show-5"><rect class="a" x="59" y="268" width="11" height="23" fill="#f0f6fc" style="animation-name:move-5"/></g>
 <text x="32" y="334" textLength="516.75" fill="#f0f6fc">want to know which pizza he likes most?</text>
-<rect class="a cover" x="31" y="314" width="518.75" height="28" fill="#0d1117" style="animation-name:c6;transform-origin:549.75px 0"/>
-<g class="a cur" style="animation-name:v6"><rect class="a" x="33" y="316" width="11" height="23" fill="#f0f6fc" style="animation-name:m6"/></g>
-<text class="a" x="32" y="372" fill="#9198a1" style="animation-name:w">&gt;</text><rect class="a" x="59" y="354" width="11" height="23" fill="#f0f6fc" style="animation-name:bl"/>
+<rect class="a cover" x="31" y="314" width="518.75" height="28" fill="#0d1117" style="animation-name:cover-c;transform-origin:549.75px 0"/>
+<g class="a cursor" style="animation-name:show-c"><rect class="a" x="33" y="316" width="11" height="23" fill="#f0f6fc" style="animation-name:move-c"/></g>
+<text class="a" x="32" y="372" fill="#9198a1" style="animation-name:prompt">&gt;</text><rect class="a" x="59" y="354" width="11" height="23" fill="#f0f6fc" style="animation-name:blink"/>
 </g>
 </svg>
